@@ -9,7 +9,7 @@ if (a >= b && a >= c && a >= d) {
 } else if (b >= a && b >= c && b >= d) {
     console.log("Largest Number is " + b);
 } else if (c >= a && c >= b && c >= d) {
-    console.log("Largest Number is " + c);
-} else {
-    console.log("Largest Number is " + d);
-}
+//     console.log("Largest Number is " + c);
+// } else {
+//     console.log("Largest Number is " + d);
+// }
