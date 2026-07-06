@@ -1,8 +1,8 @@
 
-let a = 45;
-let b = 78;
-let c = 62;
-let d = 88;
+// let a = 45;
+// let b = 78;
+// let c = 62;
+// let d = 88;
 
 if (a >= b && a >= c && a >= d) {
     console.log("Largest Number is " + a);

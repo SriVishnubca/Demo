@@ -1,24 +1,24 @@
-// let n=25;
-// let m = --n;
-// let l = m--;
-// let y = --n;
-// console.log(m);
-// console.log(l);
-// console.log(y);
+let n=25;
+let m = --n;
+let l = m--;
+let y = --n;
+console.log(m);
+console.log(l);
+console.log(y);
 
-// let n=25;
-// let m = --n;
-// let l = m--;
-// let y = --n;
-// console.log(n);
-// console.log(m);
-// console.log(l);
-// console.log(y);
+let n=25;
+let m = --n;
+let l = m--;
+let y = --n;
+console.log(n);
+console.log(m);
+console.log(l);
+console.log(y);
 
-// let str = "Hello JavaScript World";
-// console.log(str.includes("JavaScript"));
-// console.log(str.indexOf("World"));
-// console.log(str.lastIndexOf("o")); 
+let str = "Hello JavaScript World";
+console.log(str.includes("JavaScript"));
+console.log(str.indexOf("World"));
+console.log(str.lastIndexOf("o")); 
 
 
 let str = "Hello JavaScript World";
